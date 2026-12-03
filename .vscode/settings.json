@@ -1,0 +1,8 @@
+{
+  "editor.codeActionsOnSave": {
+    "source.fixAll": "explicit",
+    "source.organizeImports": "explicit",
+    "source.sortMembers": "explicit"
+  },
+  "C_Cpp.default.compilerPath": "C:/msys64/ucrt64/bin/gcc.exe"
+}
